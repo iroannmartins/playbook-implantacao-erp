@@ -18,7 +18,7 @@ flowchart LR
 ## Estrutura planejada do repositório
 - [x] [`01-checklist-kickoff.md`](./01-checklist-kickoff.md) — Levantamento inicial de regime tributário, unidades, perfis de acesso e obrigações fiscais.
 - [x] [`02-fluxo-as-is-to-be.md`](./02-fluxo-as-is-to-be.md) — Mapeamento de rotinas atuais vs. processo proposto no ERP (entradas, estoque, faturamento e financeiro).
-- [ ] `03-roteiro-capacitacao.md` — Cronograma de treinamento modular com exercícios práticos em ambiente de teste e acompanhamento de autonomia.
+- [x] [`03-roteiro-capacitacao.md`](./03-roteiro-capacitacao.md) — Cronograma de treinamento modular com exercícios práticos em ambiente de teste e acompanhamento de autonomia.
 - [ ] `04-validacao-qa-fiscal.md` — Roteiro de pré-validação (notas fiscais, XML, SPED e cenários de erro mais frequentes) antes da virada.
 - [ ] `05-kpis-e-hypercare.md` — Proposta de indicadores (tempo médio de resposta, volume de chamados por tema, CSAT e fluxo de tratativa de problemas recorrentes).
 
